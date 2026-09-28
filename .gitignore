@@ -1,0 +1,63 @@
+# ==============================================================================
+# Git Ignore for KAMP X-ray AI Project
+# Excludes heavy datasets, images, weights, and temporary artifacts
+# ==============================================================================
+
+# Python cache & checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Large Model Weights (DO NOT commit weights to git)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.bin
+yolov8n.pt
+
+# Compressed Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Heavy Dataset Folders (Download directly via Google Drive on new PC)
+dataset/test1/
+dataset/OpenLabeling-master/
+dataset/라벨링 6종 세트/
+dataset/실습 배치/
+dataset/실습별 가중치파일/
+dataset/virtual/
+dataset/clean_images/
+dataset/virtual_normals/
+dataset/yolo_datasets/
+
+# YOLO Training Runs & Generated Folders
+dataset/yolo_kfold/
+dataset/yolo_kfold_clean/
+dataset/runs/
+runs/
+
+# Large Raw Image Files (Keep documentation images in experiments/ if needed)
+*.bmp
+*.jpg
+*.jpeg
+dataset/clean_images/**/*.png
+dataset/virtual/**/*.png
+
+# Allow specific small verification and chart images
+!dataset/experiments/*.png
+!box_removal_verification.png
+
+# System & OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
