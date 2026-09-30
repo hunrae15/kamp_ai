@@ -65,6 +65,15 @@
 
 동시에 로컬의 `04_seed_M4-*.ipynb` 노트북 셀 12 실행 결과에도 깨끗한 한글 UTF-8 텍스트로 동기화 완료됨.
 
+```text
+runs/
+├── M4-T_s1/ , M4-T_s2/ (env_*.json, preds_yolo_*.csv, eval_yolo_*, preds_synth_*, eval_synth_v2_*)
+├── M4-F_s1/ , M4-F_s2/ (env_*.json, preds_yolo_*.csv, eval_yolo_*, preds_synth_*, eval_synth_v2_*)
+├── M4-B_s1/ , M4-B_s2/ (env_*.json, preds_yolo_*.csv, eval_yolo_*, preds_synth_*, eval_synth_v2_*)
+├── M4-C_s1/ , M4-C_s2/ (env_*.json, preds_yolo_*.csv, eval_yolo_*, preds_synth_*, eval_synth_v2_*)
+└── _teammate_oldlabel/ # 팀원의 구 라벨 기준 채점 결과 백업
+```
+
 ---
 
 ## 🛠️ 2. 주요 코드 및 스크립트 역할

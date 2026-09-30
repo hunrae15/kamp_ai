@@ -135,7 +135,28 @@ kamp-v2/
 │   ├── eval_yolo_ok25/                 # YOLO-B 채점 리포트, metrics.json, per_gt.csv
 │   ├── official_benchmark_comparison_table.csv # 최종 공식 리더보드 표
 │   ├── official_benchmark_comparison_table.md  # 최종 공식 리더보드 마크다운
-│   └── official_comparison_chart.png   # 공식 비교 막대 그래프
+│   ├── official_comparison_chart.png   # 공식 비교 막대 그래프
+│   │
+│   ├── [M2 & M3 시리즈]
+│   │   ├── M2/ , eval_yolo_M2/ , eval_synth_v2_yolo_M2/ # Dot만 학습
+│   │   └── M3/ , eval_yolo_M3/ , eval_synth_v2_yolo_M3/ # 6종 전체 학습 (D,L,B,F,C,T)
+│   │
+│   ├── [M4 LOO 결함 배제 실험 및 시드 반복군 (M4-L, T, F, B, C)]
+│   │   ├── M4-L/ , eval_yolo_M4-L/ , eval_synth_v2_yolo_M4-L/ # Line 제외
+│   │   ├── M4-T_s1/, M4-T_s2/ (eval_yolo_*, eval_synth_v2_*) # Low-contrast 제외 시드 반복
+│   │   ├── M4-F_s1/, M4-F_s2/ (eval_yolo_*, eval_synth_v2_*) # Fragment 제외 시드 반복
+│   │   ├── M4-B_s1/, M4-B_s2/ (eval_yolo_*, eval_synth_v2_*) # Blob 제외 시드 반복
+│   │   └── M4-C_s1/, M4-C_s2/ (eval_yolo_*, eval_synth_v2_*) # Cluster 제외 시드 반복
+│   │
+│   ├── [각 <run>별 6대 표준 산출물 구조]
+│   │   ├── runs/<run>/                 # weights/best.pt, results.csv, args.yaml
+│   │   ├── runs/env_<run>.json         # 학습 메타데이터, best_epoch, best_md5
+│   │   ├── runs/preds_yolo_<run>.csv   # 06 평가 추론 예측 결과
+│   │   ├── runs/eval_yolo_<run>/       # 06 공식 채점 리포트 (metrics.json)
+│   │   ├── runs/preds_synth_yolo_<run>.csv # 09 합성 데이터 추론 예측 결과
+│   │   └── runs/eval_synth_v2_yolo_<run>/ # 09 합성 v2 채점 리포트 (mask_or_box)
+│   │
+│   └── _teammate_oldlabel/             # [백업] 팀원의 구 라벨 기준 채점 결과 백업
 └── src/
     ├── 05_build_yolo.py
     ├── 06_evaluate.py                  # [수정 금지] 공통 공식 채점 엔진
