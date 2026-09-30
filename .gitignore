@@ -36,8 +36,8 @@ dataset/실습 배치/
 dataset/실습별 가중치파일/
 dataset/virtual/
 dataset/clean_images/
-dataset/virtual_normals/
 dataset/yolo_datasets/
+yolo/
 
 # YOLO Training Runs & Generated Folders
 dataset/yolo_kfold/
