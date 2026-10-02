@@ -44,6 +44,7 @@ dataset/yolo_kfold/
 dataset/yolo_kfold_clean/
 dataset/runs/
 runs/
+data/
 
 # Large Raw Image Files (Keep documentation images in experiments/ if needed)
 *.bmp
